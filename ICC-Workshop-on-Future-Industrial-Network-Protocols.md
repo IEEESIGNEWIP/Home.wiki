@@ -1,4 +1,5 @@
 # ICC Workshop on Future Industrial Network Protocols 
+
 IEEE International Conference on Communications
 14-18 June 2021 // Montreal, Canada
 
@@ -11,5 +12,7 @@ Webpage: [ICC'21 Workshop on Future Industrial Network Protocols ](https://icc20
 # Important Dates
 
 Paper submission deadline: January 20, 2021 (check the IEEE website for potential extensions)
+
 Notification of acceptance: February 20, 2021 (check the IEEE website for potential extensions)
+
 Camera-ready papers: March 1, 2021
